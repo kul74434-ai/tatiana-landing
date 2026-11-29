@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Таня Ашуркова — Бизнес-психолог | Тренинг-игра «Без границ»</title>
+  <meta
+    name="description"
+    content="Тренинг-игра «Без границ» с бизнес-психологом Таней Ашурковой. От внутренних ограничений — к жизни, в которой есть деньги, отношения, реализация и удовольствие. Старт 10 декабря."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="page-frame">
+      <!-- Header -->
+      <header class="site-header" id="top">
+        <a href="#top" class="brand" aria-label="Таня Ашуркова — Бизнес-психолог">
+          <span class="brand-name">Таня Ашуркова</span>
+          <span class="brand-role">Бизнес-психолог</span>
+        </a>
+
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Основная навигация">
+            <a href="#benefits">Программа</a>
+            <a href="#about">Обо мне</a>
+            <a href="#start">Старт игры</a>
+          </nav>
+          <button
+            type="button"
+            class="btn btn-primary btn-header"
+            id="header-cta"
+            data-open-modal="game"
+          >
+            Записаться <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- Block 1: Hero -->
+        <section class="hero-block" aria-labelledby="hero-heading">
+          <div class="hero-content">
+            <h1 class="hero-title" id="hero-heading">
+              Тренинг-игра
+              <span class="hero-title-accent">«Без границ»</span>
+            </h1>
+
+            <svg
+              class="hero-swoosh"
+              viewBox="0 0 320 18"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 14.5C78 4.2 198 1.5 316 8.2"
+                stroke="#D45814"
+                stroke-width="2.6"
+                stroke-linecap="round"
+              />
+            </svg>
+
+            <p class="hero-subtitle">
+              От внутренних ограничений — к жизни, в которой есть деньги, отношения,
+              реализация и удовольствие.
+            </p>
+
+            <div class="hero-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="hero-cta"
+                data-open-modal="game"
+              >
+                Участвовать в игре <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+              </button>
+              <span class="hero-note">
+                <span class="hero-note-dot" aria-hidden="true"></span>
+                Старт потока 10 декабря
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-portrait-wrap">
+              <img
+                src="./assets/tatiana-hero.jpg"
+                alt="Таня Ашуркова — бизнес-психолог и ведущая тренинг-игры «Без границ»"
+                class="hero-portrait"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Block 2: Numbered Architectural Cards -->
+        <section class="benefits-band" id="benefits" aria-labelledby="benefits-heading">
+          <div class="section-head">
+            <h2 class="section-title" id="benefits-heading">Что тебя ждёт в игре</h2>
+            <svg
+              class="section-swoosh"
+              viewBox="0 0 190 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 12.5C52 3.5 124 2.2 187 7.6"
+                stroke="#D45814"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+
+          <div class="cards-grid">
+            <article class="benefit-card">
+              <span class="card-index" aria-hidden="true">01</span>
+              <h3 class="card-title">Рост дохода и финансовая свобода</h3>
+            </article>
+
+            <article class="benefit-card">
+              <span class="card-index" aria-hidden="true">02</span>
+              <h3 class="card-title">Гармоничные отношения с собой и близкими</h3>
+            </article>
+
+            <article class="benefit-card">
+              <span class="card-index" aria-hidden="true">03</span>
+              <h3 class="card-title">Проявленность и уверенность в своих решениях</h3>
+            </article>
+
+            <article class="benefit-card">
+              <span class="card-index" aria-hidden="true">04</span>
+              <h3 class="card-title">Больше энергии, лёгкости и радости в жизни</h3>
+            </article>
+          </div>
+        </section>
+
+        <!-- Block 3: About / Host Split -->
+        <section class="about-band" id="about" aria-labelledby="about-heading">
+          <div class="about-media">
+            <img
+              src="./assets/tatiana-about.jpg"
+              alt="Таня Ашуркова — бизнес-психолог, наставник"
+              class="about-portrait"
+            />
+          </div>
+
+          <div class="about-content">
+            <div class="about-header">
+              <p class="about-eyebrow">Ведущая игры —</p>
+              <h2 class="about-name" id="about-heading">Таня Ашуркова</h2>
+              <p class="about-bio">
+                Бизнес-психолог, наставник, автор трансформационных программ.
+                Помогаю увидеть и бережно разобрать внутренние сценарии, которые
+                сдерживают масштаб и внутреннее спокойствие.
+              </p>
+            </div>
+
+            <div class="metrics-row" aria-label="Ключевые показатели практики">
+              <div class="metric-item">
+                <div class="metric-value">12+</div>
+                <div class="metric-label">лет практики</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">10 000+</div>
+                <div class="metric-label">клиентов</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-topics">
+                  Бизнес, отношения, реализация, состояние
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="about-cta"
+                data-open-modal="consult"
+              >
+                Обсудить запрос <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Block 4: Start Date & Final CTA -->
+        <section class="start-band" id="start" aria-labelledby="start-heading">
+          <div class="start-card">
+            <div class="start-date-col">
+              <div class="start-icon-box" aria-hidden="true">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="4" width="18" height="17" rx="3" />
+                  <line x1="16" y1="2.5" x2="16" y2="6" />
+                  <line x1="8" y1="2.5" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <div>
+                <p class="start-kicker">Старт игры</p>
+                <h2 class="start-date" id="start-heading">10 декабря</h2>
+              </div>
+            </div>
+
+            <div class="start-message-col">
+              <p class="start-message">
+                Заверши год с новыми смыслами, ресурсом и целями на 2027 год!
+              </p>
+              <svg
+                class="start-swoosh"
+                viewBox="0 0 150 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2 9.5C44 2.8 102 2 148 5.6"
+                  stroke="#E5671F"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+
+            <div class="start-action-col">
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="final-cta"
+                data-open-modal="game"
+              >
+                Участвовать в игре <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+              </button>
+              <button
+                type="button"
+                class="start-sublink"
+                style="background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;"
+                data-open-modal="consult"
+              >
+                Есть вопрос? Написать Татьяне
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom Minimal Summary Strip -->
+    <footer class="page-footer">
+      <span>Таня Ашуркова · Бизнес-психолог</span>
+      <span class="footer-dot" aria-hidden="true">&bull;</span>
+      <span>Тренинг-игра «Без границ»</span>
+      <span class="footer-dot" aria-hidden="true">&bull;</span>
+      <span>Онлайн-запись</span>
+    </footer>
+  </div>
+
+  <!-- Interactive Registration Modal -->
+  <div
+    class="modal-backdrop"
+    id="booking-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">
+        &times;
+      </button>
+
+      <div id="modal-form-view">
+        <p class="modal-kicker">Онлайн-запись</p>
+        <h3 class="modal-title" id="modal-title">Начнём со знакомства</h3>
+        <p class="modal-desc">
+          Оставьте контакты — Татьяна или её ассистент свяжется с вами в мессенджере и расскажет детали участия.
+        </p>
+
+        <div class="format-pills" role="group" aria-label="Формат участия">
+          <button type="button" class="format-pill is-active" data-format="game">
+            Тренинг-игра «Без границ»
+          </button>
+          <button type="button" class="format-pill" data-format="consult">
+            Индивидуальный запрос
+          </button>
+        </div>
+
+        <form id="booking-form">
+          <div class="form-field">
+            <label for="client-name">Ваше имя</label>
+            <input
+              id="client-name"
+              name="name"
+              type="text"
+              placeholder="Например, Елена"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="client-contact">Telegram или WhatsApp</label>
+            <input
+              id="client-contact"
+              name="contact"
+              type="text"
+              placeholder="@username или +7 (999) 000-00-00"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="client-note">Что сейчас важнее всего? (необязательно)</label>
+            <textarea
+              id="client-note"
+              name="note"
+              rows="2"
+              placeholder="Доход, проявленность, отношения или личный запрос"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary modal-submit">
+            Отправить заявку <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+          </button>
+        </form>
+      </div>
+
+      <div class="modal-success" id="modal-success-view">
+        <div class="success-badge" aria-hidden="true">&#10003;</div>
+        <h3 class="modal-title">Заявка принята</h3>
+        <p class="modal-desc" id="success-text">
+          Спасибо! Мы свяжемся с вами в ближайшее время и пришлём программу тренинг-игры «Без границ».
+        </p>
+        <button type="button" class="btn btn-primary" id="success-close">
+          Вернуться на сайт
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
