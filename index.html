@@ -243,11 +243,19 @@
             <div class="about-cta">
               <button
                 type="button"
-                class="btn btn-outline"
+                class="btn btn-primary"
                 id="about-cta"
-                data-open-modal="consult"
+                data-open-modal="game"
               >
-                Обсудить запрос <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+                Занять место <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline btn-trial"
+                id="trial-cta"
+                data-open-modal="trial"
+              >
+                ПРОБНАЯ НЕДЕЛЯ
               </button>
             </div>
           </div>
@@ -358,8 +366,11 @@
           <button type="button" class="format-pill is-active" data-format="game">
             Тренинг-игра «Без границ»
           </button>
+          <button type="button" class="format-pill" data-format="trial">
+            Пробная неделя
+          </button>
           <button type="button" class="format-pill" data-format="consult">
-            Индивидуальный запрос
+            Задать вопрос
           </button>
         </div>
 

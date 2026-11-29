@@ -271,6 +271,13 @@ a {
   box-shadow: 0 12px 24px -10px var(--accent-glow);
 }
 
+.btn-trial {
+  padding: 14px 22px;
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
 /* ==========================================================================
    Block 1: Hero Section
    ========================================================================== */
@@ -887,6 +894,10 @@ a {
   grid-template-columns: 1fr 1fr;
   gap: 10px;
   margin-bottom: 16px;
+}
+
+.format-pill:first-child {
+  grid-column: 1 / -1;
 }
 
 .format-pill {

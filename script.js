@@ -65,10 +65,12 @@
   bookingForm.addEventListener('submit', (event) => {
     event.preventDefault();
     const name = document.getElementById('client-name').value.trim();
-    const label =
-      activeFormat === 'game'
-        ? 'тренинг-игры «Без границ» (старт 10 декабря)'
-        : 'индивидуальной консультации с Татьяной Ашурковой';
+    const formatLabels = {
+      game: 'тренинг-игры «Без границ» (старт 10 декабря)',
+      trial: 'пробной недели тренинг-игры «Без границ»',
+      consult: 'консультации с Татьяной Ашурковой',
+    };
+    const label = formatLabels[activeFormat] || formatLabels.game;
 
     successText.textContent = `${name ? name + ', спасибо!' : 'Спасибо!'} Мы свяжемся с вами в ближайшее время и пришлём детали ${label}.`;
     formView.style.display = 'none';
