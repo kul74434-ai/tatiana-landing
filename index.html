@@ -50,23 +50,14 @@
           <div class="hero-content">
             <h1 class="hero-title" id="hero-heading">
               Тренинг-игра
-              <span class="hero-title-accent">«Без границ»</span>
-            </h1>
-
-            <svg
-              class="hero-swoosh"
-              viewBox="0 0 320 18"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-            >
-              <path
-                d="M3 14.5C78 4.2 198 1.5 316 8.2"
-                stroke="#841731"
-                stroke-width="2.6"
-                stroke-linecap="round"
+              <span class="sr-only">«Без границ»</span>
+              <img
+                src="./assets/bez-granic.svg"
+                alt=""
+                class="hero-calligraphy"
+                aria-hidden="true"
               />
-            </svg>
+            </h1>
 
             <p class="hero-subtitle">
               От внутренних ограничений — к жизни, в которой есть деньги, отношения,
@@ -264,67 +255,77 @@
         <!-- Block 5: Start Date & Final CTA -->
         <section class="start-band" id="start" aria-labelledby="start-heading">
           <div class="start-card">
-            <div class="start-date-col">
-              <div class="start-icon-box" aria-hidden="true">
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+            <img
+              src="./assets/start-banner-bg.jpg"
+              alt=""
+              class="start-bg-photo"
+              aria-hidden="true"
+            />
+            <div class="start-inner">
+              <div class="start-top-row">
+                <div class="start-date-col">
+                  <div class="start-calendar-icon" aria-hidden="true">
+                    <svg
+                      width="44"
+                      height="44"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.35"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="4.5" width="18" height="16" rx="2.8" />
+                      <line x1="16" y1="2.5" x2="16" y2="6" />
+                      <line x1="8" y1="2.5" x2="8" y2="6" />
+                      <line x1="3" y1="9.5" x2="21" y2="9.5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="start-kicker">Старт игры</p>
+                    <h2 class="start-date" id="start-heading">10 декабря</h2>
+                  </div>
+                </div>
+
+                <div class="start-message-col">
+                  <p class="start-message">
+                    Заверши год с новыми смыслами, ресурсом и целями на 2027 год!
+                  </p>
+                  <svg
+                    class="start-swoosh"
+                    viewBox="0 0 200 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3 13.5C58 3.2 134 1.8 197 6.8"
+                      stroke="#841731"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="start-action-col">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-start-cta"
+                  id="final-cta"
+                  data-open-modal="game"
                 >
-                  <rect x="3" y="4" width="18" height="17" rx="3" />
-                  <line x1="16" y1="2.5" x2="16" y2="6" />
-                  <line x1="8" y1="2.5" x2="8" y2="6" />
-                  <line x1="3" y1="10" x2="21" y2="10" />
-                </svg>
+                  Участвовать в игре <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
+                </button>
+                <button
+                  type="button"
+                  class="start-sublink"
+                  style="background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;"
+                  data-open-modal="consult"
+                >
+                  Есть вопрос? Написать Татьяне
+                </button>
               </div>
-              <div>
-                <p class="start-kicker">Старт игры</p>
-                <h2 class="start-date" id="start-heading">10 декабря</h2>
-              </div>
-            </div>
-
-            <div class="start-message-col">
-              <p class="start-message">
-                Заверши год с новыми смыслами, ресурсом и целями на 2027 год!
-              </p>
-              <svg
-                class="start-swoosh"
-                viewBox="0 0 150 12"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <path
-                  d="M2 9.5C44 2.8 102 2 148 5.6"
-                  stroke="#841731"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                />
-              </svg>
-            </div>
-
-            <div class="start-action-col">
-              <button
-                type="button"
-                class="btn btn-primary"
-                id="final-cta"
-                data-open-modal="game"
-              >
-                Участвовать в игре <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h11"/><path d="M10 4.5 14.5 9 10 13.5"/></svg></span>
-              </button>
-              <button
-                type="button"
-                class="start-sublink"
-                style="background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;"
-                data-open-modal="consult"
-              >
-                Есть вопрос? Написать Татьяне
-              </button>
             </div>
           </div>
         </section>
