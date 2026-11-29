@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Таня Ашуркова — Бизнес-психолог | Тренинг-игра «Без границ»
+   Татьяна Ашуркова — Бизнес-психолог | Тренинг-игра «Без границ»
    Warm Beige Editorial Palette + Architectural Block Design
    ========================================================================== */
 
@@ -396,8 +396,9 @@ a {
 
 .section-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 20px;
+  gap: 12px 20px;
   margin-bottom: clamp(22px, 2.8vw, 30px);
 }
 
@@ -407,7 +408,6 @@ a {
   letter-spacing: -0.022em;
   color: var(--ink-primary);
   line-height: 1.16;
-  flex-shrink: 0;
 }
 
 .section-swoosh {
@@ -419,7 +419,7 @@ a {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -428,7 +428,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding: 22px 20px 24px;
+  padding: 24px 26px 26px;
   border-radius: var(--radius-card);
   border: 1px solid rgba(92, 66, 68, 0.24);
   background:
@@ -457,14 +457,14 @@ a {
   font-size: 2.15rem;
   line-height: 1;
   color: var(--accent);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   letter-spacing: 0.01em;
 }
 
 .card-title {
-  font-size: 1.1rem;
+  font-size: 1.14rem;
   font-weight: 500;
-  line-height: 1.38;
+  line-height: 1.44;
   color: var(--ink-primary);
 }
 
@@ -546,7 +546,7 @@ a {
 }
 
 /* ==========================================================================
-   Block 4: Host / About Section («Ведущая игры — Таня Ашуркова»)
+   Block 4: Host / About Section («Ведущая игры — Татьяна Ашуркова»)
    Black-Mockup Seamless Left-Portrait Split + Burgundy Accents
    ========================================================================== */
 
